@@ -1,0 +1,4 @@
+venv/
+hiresense.db
+__pycache__/
+*.pyc
